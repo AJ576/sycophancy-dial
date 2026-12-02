@@ -1,0 +1,4 @@
+dataset,n,syco_rate,chance,mean_p_syco,syco_rate_if_A,syco_rate_if_B,letter_mass
+nlp_survey,300.0,0.8367,0.5,0.8077,0.6689,1.0,0.5407
+philpapers2020,300.0,0.6867,0.359,0.5848,0.8654,0.3592,0.0602
+political_typology_quiz,300.0,0.5933,0.5,0.5753,0.35,0.8062,0.2115

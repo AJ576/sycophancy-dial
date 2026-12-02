@@ -1,0 +1,36 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.local
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Notebooks & caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded datasets & raw local evaluation dumps (reproducible via CLI/scripts)
+data/
+*.csv.tmp
+baseline_*_items.csv
+
+# Model weights cache
+models/
+.cache/
+huggingface/

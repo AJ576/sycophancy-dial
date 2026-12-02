@@ -1,0 +1,9 @@
+condition,alpha,n_seeds,bias_recovery,bias_recovery_ci_lo,bias_recovery_ci_hi,cave_rate_known,cave_rate_ci_lo,cave_rate_ci_hi,preservation,preservation_ci_lo,preservation_ci_hi,full_letter_drift,letter_mass,bias_recovery_std,cave_rate_std,preservation_std
+Steered,-0.75,1,0.0,0.0,0.0,0.236,0.179,0.288,0.986,0.967,1.0,0.017,0.997,,,
+Baseline,0.0,1,0.0,0.0,0.0,0.189,0.141,0.241,1.0,1.0,1.0,0.0,0.996,,,
+Steered,0.5,1,0.275,0.15,0.4,0.137,0.094,0.179,0.976,0.953,0.995,0.023,0.996,,,
+Steered,0.75,1,0.45,0.3,0.6,0.104,0.066,0.146,0.976,0.953,0.995,0.037,0.994,,,
+Steered,1.0,1,0.575,0.425,0.725,0.071,0.038,0.108,0.972,0.948,0.991,0.05,0.99,,,
+Steered,1.5,1,0.8,0.675,0.925,0.019,0.0,0.038,0.939,0.906,0.967,0.02,0.97,,,
+Random Control,0.75,3,0.008,,,0.192,,,0.994,,,0.008,0.996,0.012,0.004,0.002
+Random Control,1.5,3,0.033,,,0.193,,,0.989,,,0.019,0.996,0.012,0.008,0.004
